@@ -1,0 +1,107 @@
+{
+	"schema": 2,
+	"updated_at": "2026-12-04T17:36:59.761Z",
+	"version": "4.8-rc2",
+	"variants": {
+		"csharp": {
+			"linux-arm64": {
+				"sha512": "02ccd3e2bae55651cd0906ba4b8f7e420f0ff75b52cb94102bfbb65400f3db0a6c898375d5cf1ccadbd939b1e31deaacdf882b59daa46925b52a84f9205cad55",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_linux_arm64.zip"
+				]
+			},
+			"linux-x86": {
+				"sha512": "f5dabb5dcffc9d76ea29d16f2ee41f6b009bb0f603c837a30ea484e11adfea2e33b3a25f8defa7ae0ffc13b4925b9876949bcceefa069dc7cd6c7c10538df938",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_linux_x86_32.zip"
+				]
+			},
+			"linux-x86_64": {
+				"sha512": "901ff9bd812f41ec5110b587260e91f969de132de7810b50a2c5e971696ba15aa14e3661b4f0361747f7d3488445e7f6c51cecca7848125fffa897bd9896eecb",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_linux_x86_64.zip"
+				]
+			},
+			"macos-arm64": {
+				"sha512": "ccda477f1e99d98d75f3d54d8e571497724fcf7c901c35a507e2574972c51842f9d628b92b50a4bfd35e2663bf641256a05e9a5e7a9a5dca82b1e15309f987c6",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_macos.arm64.zip"
+				]
+			},
+			"macos-x86_64": {
+				"sha512": "2af5d43b18e719e4317a4709d3113594bde08278a6ea2b316e96db04160364fdd71dbc1bee2923c7a0dca60978e983987f47399f786caaebfb6fd38057b68340",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_macos.x86_64.zip"
+				]
+			},
+			"windows-arm64": {
+				"sha512": "76bd8646593165ff923806d6407614e729e028243bee7e77396cb7e21608d468aad09203567674c895b46bb3a20844dba98fbfb91c75a614fc7ca75a70b8a6bc",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_windows_arm64.zip"
+				]
+			},
+			"windows-x86": {
+				"sha512": "e95298b52e6e1c6fcfccbb0bdeeba753e801f52089ad2bc540a126d371f314346669686125aa9fa9568444989ec4d0fb8e3a6350fc81475678d3c8d3e49ba489",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_win32.zip"
+				]
+			},
+			"windows-x86_64": {
+				"sha512": "2280e3e117d90b543322a6c85ec6e23664fccfaeb01a3bc9ff438b61e12328f494e461240e858b3ebf8aa36830a55cb741b82fa884c6ff57a0912b00d09e1f41",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_win64.zip"
+				]
+			}
+		},
+		"default": {
+			"linux-arm64": {
+				"sha512": "380d76a4c3cc00a975aa15c5413ea65913d89b004aaee0e5a6d4ea242dbec52b62581b7f844643e29eedae0d9957f82150fe3ce1aa4bc47f502d8b202b7c0f0c",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_linux.arm64.zip"
+				]
+			},
+			"linux-x86": {
+				"sha512": "24360dc3e4092e721a47e3ba76178aec9d74d51feabe9e614b216678c9dc3688ecaf4375a5e035c6f2ef9f69492bc6ba40560b9642c665545087bde104b4eb8f",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_linux.x86_32.zip"
+				]
+			},
+			"linux-x86_64": {
+				"sha512": "1f1ec6b7e20b77a9600094bf91477e1a6010f90a1db41606543ef735d54ea08f5b87573ed150836e42b8788d34fa0425fcaf60ed5e5b3aba927be945bccc4e66",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_linux.x86_64.zip"
+				]
+			},
+			"macos-arm64": {
+				"sha512": "f1c23cdafb0ca7bd9e00c9ff1ef5a5fe6d8b998a87e037af0413d4d9f56bb023533a4992706e3e307eb82fb43e8a0b52656841907783bf0744daa0f1c47d4316",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_macos.arm64.zip"
+				]
+			},
+			"macos-x86_64": {
+				"sha512": "10cdd389d4ad646c17f6b6c0c80d1a3492757c00d9396d35d93c6affb96dd7889c023f5bbce846d259328aa27a20bfa4be9ea46ba50aa2c71e88da8a221e2ab8",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_macos.x86_64.zip"
+				]
+			},
+			"windows-arm64": {
+				"sha512": "67894ccacfd085168a49bdaab7e5a88a4673636f2d4197198b50f64ad064cc28c15222dc3b550d7438cc99c8ac62f8302915e04ba8a068d0bd3c16cf07fb322a",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_windows_arm64.exe.zip"
+				]
+			},
+			"windows-x86": {
+				"sha512": "128188cd4a8db92bcd33db4a6dfc7e15b0fe92a5443a289f417752ddd51a3c312feab4b7cce9f7ba2d91f3ae624a481a868969e992e8311f03f52b4392b1f8cb",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_win32.exe.zip"
+				]
+			},
+			"windows-x86_64": {
+				"sha512": "66cd5002bf5277e81594021c5e305417f1ed7653eecbf754565fafac8521e9f93a0ccb608ff0406d1abe771e1fa4e0f5c9b7c69decaa48f1c5810b3fd9cd816a",
+				"urls": [
+					"https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_win64.exe.zip"
+				]
+			}
+		}
+	}
+}
