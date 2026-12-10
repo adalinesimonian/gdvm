@@ -267,9 +267,9 @@ __metadata:
   linkType: hard
 
 "@fontsource/fira-code@npm:^5.2.7":
-  version: 5.3.0
-  resolution: "@fontsource/fira-code@npm:5.3.0"
-  checksum: 10c0/402416a8a645b4f7e5be72f223626a68c0a60fd836d5f7e8b840a07ed83637663abe70e8d05f88602225248df90bbd733807dab1e819aab65557e9fbdafed8d4
+  version: 5.3.1
+  resolution: "@fontsource/fira-code@npm:5.3.1"
+  checksum: 10c0/82246b0edeacaac420d31b76cd2c254ffa5a858ca7be67dfac769a9980d023d23b3d87ce72bf84e403731478601a6fd8a2ee53511c11c8092944a549a1ee3eb6
   languageName: node
   linkType: hard
 
