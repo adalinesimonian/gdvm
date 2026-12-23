@@ -2,6 +2,11 @@
 	"schema": 2,
 	"releases": [
 		{
+			"version": "4.9-dev1",
+			"variants": {},
+			"path": "releases/4.9-dev1.json"
+		},
+		{
 			"version": "4.8-stable",
 			"variants": {
 				"csharp": [
